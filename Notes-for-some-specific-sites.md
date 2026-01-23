@@ -1,12 +1,11 @@
 # Wikipedia
 
-When using this style, the recommended setting on the Wikipedia page is the *day mode*.  
-Night mode is an attempt by Wikipedia to fix the oversight when Wikipedia was designed without Day/Night switch functionality.  
+When using this style, the recommended setting on the Wikipedia page itself is the *Color (beta): Light*.  
+The *Color (beta): Dark* is an attempt by Wikipedia to fix the oversight when Wikipedia was designed without Day/Night switch functionality.  
 It does some horrific things. Shading all pictures, removing color backgrounds, sometimes crucial for context, adding some generic rules with !important, which use to break this UserStyle.
 
 ## Wikipedia Limitation
-There will be some unreadable parts. Use mouse to select such parts to read them.  
-
+When there are some small unreadable parts, use mouse to select such parts to read them.  
 If it's an issue repeating itself on multiple pages, report it here.  
 Wikipedia differs from a common web site in it's being from technical perspective basically a web hosting service.  
 Every page is made by different authors and they are allowed to use any colors they desire, or even redesign parts of the page.  
