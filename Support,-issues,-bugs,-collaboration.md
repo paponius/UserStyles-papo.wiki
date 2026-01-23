@@ -1,3 +1,12 @@
+# Collaboration
+Help is appreciated,  
+- Use *Issues*: the URL and either a screenshot with the part with an issue marked, or some sort of description.  
+- *Discussions* if the problem doesn't fit into *Issues*  
+- paponius@discord
+- Fix it yourself. Copy the CSS to this directory, follow the approach used in the file.  
+  Do not change/add bigger parts without starting a *Discussion*.  
+  Do not just add an overruling ruleset somewhere. There is a system. (in most parts)  
+  No !important where not necessary, also specificity at the minimum required.  
 
 ### Support
 If you find a broken page, especially with hardly readable text, please report it.  
