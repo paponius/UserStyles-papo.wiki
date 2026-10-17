@@ -1,11 +1,56 @@
-This text was before in README.md  
-It got too long and incoherent over years.  
-I created this wiki and will move parts of this in corresponding pages over time.
+# Addendum & Historical Notes
 
-Don't read this if you did not [read the main README file.](https://github.com/paponius/UserStyles/)  
-It's just bits and pieces here now.
+This page captures historical context, background philosophy, and technical design notes migrated from earlier project documentation.
 
 ---
+
+## 🎯 Design Philosophy & Purpose
+
+The primary goal of these *Dark* and *DeAnnoy* styles is to ensure **comfortable reading and quick visual orientation**.
+
+* **Functional Color Scheme:** Rather than flattening all elements into a uniform shade, specific colors are preserved or restored to convey meaning:
+* **Smart Links:** Distinct colors differentiate links pointing to specific articles versus general category pages or section tags.
+* **Visited Links:** Restores standard browser visited-link colors (often hidden by modern site designs) so you know what you have already read.
+* **Headings:** Separate colors are used for main headlines versus secondary sub-headings to create a clear reading hierarchy.
+
+
+* **Minimalist Maintenance:** Styles avoid changing every minor layout detail, focusing strictly on high-impact reading areas. Keeping styles lightweight ensures long-term continuity and easier updates when target sites change.
+* **Contrast & Eye Strain:** Standard settings prioritize readable contrast (light text on dark backgrounds) while avoiding eye fatigue.
+
+---
+
+## 📱 Resolution & Mobile Support
+
+* Styles marked with `[m]` in their description include rules for mobile layouts and responsive page widths.
+* Lower-resolution testing is ongoing, with wider mobile support planned as browser extensions evolve on mobile platforms.
+* When site CSS indicates that a rule applies only to specific resolutions, the style respects those original media query bounds.
+
+---
+
+## 💡 Advanced Customization (CSS Overrides)
+
+Advanced users who want to customize variables globally or override specific rules without losing update compatibility can do so via Stylus:
+
+1. Create a new personal style in Stylus and assign the same `@-moz-document` target as the original style.
+2. Define only your custom `:root` variable overrides in this new style.
+3. In Stylus, navigate to **Actions > Style Injection Order** and move your custom style **above** the installed style.
+4. When the main UserStyle updates, your custom variable overrides will remain intact without needing manual re-application.
+
+---
+
+## ⚖️ License & Compatibility Note
+
+* **License:** These UserStyles are published under **CC BY-NC-SA 4.0** (Attribution-NonCommercial-ShareAlike).
+* **Incompatibility:** Commercial exploitation of these styles (including usage via ad-supported tools like *Stylish*) is strictly prohibited by this license.
+
+
+
+
+
+
+---
+
+# old old
 
 There are two types of UserStyles in this collection. Name of one always starts with *Dark*, the other with *DeAnnoy*.  
 They work together or independently.  
@@ -68,10 +113,6 @@ more-on cards not dark-styled or unreadable
 Some cards on moreon sections mentioned above can't be styled. I try to return light BG for them, or just exclude those sections from dark styling, while offering an Option to hide them in *DeAnnoy*.  
 As I myself have them disabled, I rarely check if text on them is at least readable, but I would fix an issue with them if reported.
 
-Some ADs might become unreadable.  
-*Dark* UserCSS offer Option to highlight ADs by adding a custom background to them. But this might make some poorly coded ADs unreadable.  
-Furthermore, in some cases, ADs in an iframe without src will get dark background and white text colors, which also breaks readability of such ADs.  
-I don't try to fix these cases. The content provider still gets paid by the AD owner and the AD owner should not have been relying on white BG and black text.
 
 ### Features
 Dark _Styles_ I use for news media and similar sites have these common features:  
