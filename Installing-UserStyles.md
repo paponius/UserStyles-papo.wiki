@@ -11,8 +11,8 @@ To install and use these styles, you need a UserCSS-compatible browser extension
 
 Download Stylus for your browser:
 
-* 🦊 **[[Stylus for Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/)](https://addons.mozilla.org/en-US/firefox/addon/styl-us/)**
-* 🌐 **[[Stylus for Chrome / Brave / Edge](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)**
+* 🦊 **[Stylus for Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/)**
+* 🌐 **[Stylus for Chrome / Brave / Edge](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)**
 
 ---
 
@@ -27,7 +27,7 @@ Download Stylus for your browser:
 
 ### Method B: Directly from UserStyles.world (USw)
 
-Browse and install styles directly from the **[[UserStyles.world Papo Collection](https://userstyles.world/user/papo)](https://userstyles.world/user/papo)**.
+Browse and install styles directly from the **[UserStyles.world Papo Collection](https://userstyles.world/user/papo)**.
 
 * **Bulk Installation:** Ideal for setting up styles for sites you use occasionally without having to visit each page individually to trigger the browser extension menu.
 
