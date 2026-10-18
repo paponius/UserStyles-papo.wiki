@@ -29,7 +29,7 @@ Contributions, pull requests, and fixes from the community are appreciated!
 
 * **UserStyles.world (USw) is the Master:** The primary source for editing and publishing styles is USw (`[https://userstyles.world/user/papo](https://userstyles.world/user/papo)`).
 * **Automated Sync:** GitHub Actions automatically syncs styles from USw to this repository. Direct Pull Requests to `main` cannot be accepted directly, as automated syncs would overwrite them.
-* **Site Clones branch:** [Technical details](https://github.com/paponius/UserStyles/site-clones) on how multi-site clones are automatically generated and synchronized across USw.
+* **Site Clones branch:** [Technical details](https://github.com/paponius/UserStyles/tree/site-clones) on how multi-site clones are automatically generated and synchronized across USw.
 * **How to Submit Changes:**
 1. **Option A (Recommended for small fixes):** Post your proposed CSS snippet directly in a **GitHub Issue** or **Discussion**.
 2. **Option B (For larger changes):** Create a separate git branch or fork, make your edits, and open a Pull Request against that branch (or discuss it first in Issues). Once verified, the changes will be integrated upstream into USw.
