@@ -1,5 +1,3 @@
-# Installing UserStyles
-
 To install and use these styles, you need a UserCSS-compatible browser extension such as **Stylus**.
 
 > **⚠️ Extension Requirement:**
