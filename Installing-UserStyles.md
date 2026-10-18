@@ -48,3 +48,27 @@ Once installed, click the **Stylus extension icon** in your toolbar while visiti
 1. Click the **gear icon (⚙️)** next to the installed style name to open its customization menu.
 2. Tweak primary colors, typography, or backgrounds to your liking, or select a built-in preset.
 3. To configure all installed styles globally in one place, install the master **Global Config** style.
+
+---
+
+## Stylish vs. Stylus & Licensing Policy
+
+**Stylus** was originally created as a fork of the **Stylish** browser extension. The transition became necessary after Stylish was acquired by SimilarWeb, an analytics company that converted the extension into data-tracking spyware. Stylish was subsequently caught covertly recording users' full browsing history and personal web activity, leading to its temporary ban from both the Chrome Web Store and Firefox Add-ons.
+
+In response, community developers created **Stylus**—stripping out all tracking code, telemetry, and monetization mechanics to restore a clean, privacy-focused userstyle manager.
+
+### Incompatibility & Licensing Restrictions
+
+The **Dark** and **DeAnnoy** styles in this repository are intentionally designed to block support for the Stylish extension:
+
+* **Commercial Exploitation:** Stylish operates by monetizing user activity and user-submitted content.
+* **License Terms:** All styles in this collection are published under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** license. Using these styles within the Stylish extension violates these non-commercial licensing terms.
+
+### How to Switch
+
+If you are still using **Stylish**, it is strongly recommended to migrate to **Stylus**:
+
+1. Export or back up your existing styles from Stylish.
+2. Uninstall Stylish and install **Stylus** from your browser's extension store.
+3. Import your saved styles into Stylus, or pull fresh versions directly from repositories such as **UserStyles.world (USw)** or GitHub.
+
