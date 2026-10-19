@@ -1,4 +1,3 @@
-# Addendum & Historical Notes
 
 This page captures historical context, background philosophy, and technical design notes migrated from earlier project documentation.
 
