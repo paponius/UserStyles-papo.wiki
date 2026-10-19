@@ -78,14 +78,6 @@ Despite that, if someone prefers "clean" mode, these colors can be made uniform.
 
 
 
-The main problem with _styles_ is, they tend to stop working over time. This is because the site they are made for does change
-and the maintainer does not have time to keep updating the style.  
-
-In this set of _styles_ I try to keep a _style_ as simple as possible, not changing every small detail, but only those that matter the most.  
-This way I can keep up with fixes to all my _styles_.  
-I use these _styles_ myself since 2017, so there is some warranty of continuity.  
-I have tens of _styles_ and plan to share majority of them.  
-
 
 ### Features
 Dark _Styles_ I use for news media and similar sites have these common features:  
