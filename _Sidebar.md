@@ -1,0 +1,7 @@
+* [[Home]]
+* [[Dark UserStyle Options]]
+* [[DeAnnoy Options & Features]]
+* [[Installing UserStyles]]
+* [[Notes for some specific sites]]
+* [[Support, issues, bugs, collaboration]]
+* [[Addendum]]
