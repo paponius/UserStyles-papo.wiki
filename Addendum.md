@@ -50,7 +50,7 @@ Advanced users who want to customize variables globally or override specific rul
 
 ---
 
-# old old
+# Pieces of old notes and descriptions 
 
 There are two types of UserStyles in this collection. Name of one always starts with *Dark*, the other with *DeAnnoy*.  
 They work together or independently.  
@@ -62,15 +62,6 @@ Besides custom colors, they also add some features to a web page content.
 
 
 *DeAnnoy* UserCSSs usually offer an Option to un-stick headers, make article text wider, rearrange or hide objects on a site.  
-see: https://github.com/paponius/UserStyles/blob/main/DeAnnoy/DeAnnoy.md
-
-Note, that the look used in a thumbnail preview is just a default setting (3). This can very easily and completely be changed in Options.  
-There might be three reasons for a user to seek a change of the usual style of the web page, with black text on white background.  
-1. Page is too bright. Hurting the eyes.
-2. Page is not clean, uniform.
-3. The page is hypnotizing and is hard to keep focus while reading."
-
-Here is an example how Wikipedia would look, for each of these points, with a change in Options done by just a few clicks.  
 
 
 Despite the customization, the *Dark* theme must stay "dark". That is lighter text on darker background.  
@@ -87,10 +78,6 @@ Despite that, if someone prefers "clean" mode, these colors can be made uniform.
 
 
 
-#### Description of some of my Styles:  
-[Dark BBC](Dark%20BBC/description.md)  
-[Dark Wikipedia](Dark%20Wikipedia/description.md)
-
 The main problem with _styles_ is, they tend to stop working over time. This is because the site they are made for does change
 and the maintainer does not have time to keep updating the style.  
 
@@ -98,20 +85,6 @@ In this set of _styles_ I try to keep a _style_ as simple as possible, not chang
 This way I can keep up with fixes to all my _styles_.  
 I use these _styles_ myself since 2017, so there is some warranty of continuity.  
 I have tens of _styles_ and plan to share majority of them.  
-
-### ADs
-Standard ADs are not removed by *Dark* and *DeAnnoy* UserCSS.  
-For two reasons. I don't want to support general AD removing. And to follow a practice of not combining multiple purposes into one package.  
-
-The exception are annoying and nefarious ADs. Such can be disabled in *DeAnnoy* UC.
-I consider annoying ADs to be those sticking on the screen, or hiding page content until dismissed. I try to unstick them, not hide them.  
-Nefarious ADs imitate a style of a news article. They look or even say they are relevant to the news article, but they never contain what was promised they would.  
-Opening them results in wasted time or even being mislead about some health treatment as they try to pretend they were written by some respected news outlet.  
-Sometimes these AD providers mix such ADs with real related stories. In some *DeAnnoy* UC there is an Option to only hide ADs from such blocks, in some only to hide whole more-on sections.
-
-more-on cards not dark-styled or unreadable  
-Some cards on moreon sections mentioned above can't be styled. I try to return light BG for them, or just exclude those sections from dark styling, while offering an Option to hide them in *DeAnnoy*.  
-As I myself have them disabled, I rarely check if text on them is at least readable, but I would fix an issue with them if reported.
 
 
 ### Features
@@ -146,40 +119,3 @@ Advanced users could also override variables in :root section of my _styles_, to
 and define just the :root section only with rules you want to override. Then use **Actions > Style Injection Order** in Stylus plugin Options, to place your _style_ above mine.
 When site changes and I'll update my _style_, your override rules will still work and you don't have to do anything to keep the site as you like it.  
 
-### Reporting problems
-There might be unstyled elements, as I have various site customizing gadgets. Not just AD blocker.  
-I try to disable them sporadically to check how the site would look for others. But not always and not thoroughly.  
-If you see an element which is particularly intrusive by its brightness, please file an Issue, make a screenshot and add a description.  
-If you want, you can make a fix yourself and push a merge. I'll accept, but later will probably edit your edit anyway. So expect that in advance and don't be upset.  
-
-### Stylish trick
-Stylus was "forked" from Stylish. In another words Stylus is a new version of Stylish.  
-The change in name was necessary because Stylish, along with its domain, user styles and user base was sold to a profiteer, who turned the Stylish extension into a virus.  
-Stylus started where Stylish left off and it's without any undesired "features".  
-
-*Dark* and *DeAnnoy* styles from this collection do not work with the evil Stylish. That is on purpose.  
-Also, the licence of these UserStyles is not compatible with Stylus plugin. You can't use it legaly in Stylish plugin. It's CC BY-NC-SA 4.0, (non-comercial) and Stylish is making money on exploiting its users and misusing user created content commercially.  
-
-If you use **Stylish**, change to **Stylus**, you can keep all styles you have and use more sources for even more _styles_.  
-
-### GIT
-All styles using this look-alike theme are located 
-Styles using Around 40 indistyles are not here in git now.  
-They are for now only in USw repository: https://userstyles.world/user/papo  
-Use **Issues** here in Github to report a problem.  
-
-If you really really want to fix a _style_, you can commit the whole css file here and I'll manually link it or copy it to USw Store.  
-The rules are: Maintain principles mentioned above. Use existing code style. Overload original site css where possible, do not use !important,
-do not style insignificant details or not easy reachable page, use variable where appropriate.
-To save your time, discuss in _Issues_ section before, to be sure the commit won't be discarded.
-
-I am still trying to find / waiting for a good work-flow solution.  
-Maintaining a style could be time demanding as the styled site can change often.  
-What I do is, when I see a problem, I'll fix it in Stylus web editor.  
-It then offers a way to upload to userstyles.world by a press of a button. But I can't get them here to git auto-magically.  
-We can link styles in userstyles.world to git, and they're updated when a style in git updates, but not the other way around.  
-
-
-
-
-[What is Stylus and what else is there.](https://github.com/paponius/UserStyles/wiki/Addendum#stylish-trick)  
